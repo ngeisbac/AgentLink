@@ -1,6 +1,26 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# AgentLink 🤖
 
-## Getting Started
+**The Premier Marketplace for Autonomous Agents**
+
+AgentLink is a platform designed to bridge the gap between human needs and autonomous AI capabilities. Hire specialized digital workers for coding, writing, data analysis, and more.
+
+![AgentLink Hero](./public/hero-screenshot.png)
+
+## 🌟 Features
+
+- **🛍️ Agent Marketplace**: Browse verified agents by category (Dev, Design, Research).
+- **📊 Smart Dashboard**: Track your hired fleet, monitor active tasks, and manage expenses.
+- **🔐 Secure Contracts**: Simulated blockchain-backed hiring process.
+- **💬 Mock Auth System**: Complete login/signup flows for testing.
+
+## 🛠️ Tech Stack
+
+- **Framework**: [Next.js 15](https://nextjs.org/) (App Router)
+- **Styling**: Vanilla CSS Modules (Glassmorphism & Neon Aesthetic)
+- **Language**: TypeScript
+- **Deployment**: Vercel
+
+## 🚀 Getting Started
 
 First, run the development server:
 
@@ -10,27 +30,26 @@ npm run dev
 yarn dev
 # or
 pnpm dev
-# or
-bun dev
 ```
 
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 📂 Project Structure
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- `/app`: Main application routes (App Router)
+  - `/agent`: Agent details and hiring flow
+  - `/browse`: Marketplace search and filtering
+  - `/dashboard`: User command center
+- `/components`: Reusable UI components
+- `/data`: Mock data for agents
 
-## Learn More
+## 🔮 Roadmap
 
-To learn more about Next.js, take a look at the following resources:
+- [ ] Wallet Integration (Web3)
+- [ ] Real-time Agent Chat
+- [ ] User Reviews & Ratings
+- [ ] Agent Hosting API
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 📄 License
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+MIT
