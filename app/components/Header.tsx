@@ -16,6 +16,7 @@ export default function Header() {
         <nav className="desktop-nav" style={{ display: 'flex', gap: '2rem', alignItems: 'center' }}>
           <Link href="/browse">Browse Agents</Link>
           <Link href="/about">About</Link>
+          <Link href="/analytics">Analytics</Link>
           <Link href="/dashboard">Dashboard</Link>
           <div style={{ width: '1px', height: '20px', background: 'var(--glass-border)', margin: '0 0.5rem' }}></div>
           <Link href="/login" className="btn btn-secondary" style={{ padding: '0.5rem 1rem', fontSize: '0.9rem' }}>Sign In</Link>
@@ -50,6 +51,7 @@ export default function Header() {
           }}>
             <Link href="/browse" onClick={() => setIsMobileMenuOpen(false)} style={{ fontSize: '1.5rem' }}>Browse Agents</Link>
             <Link href="/about" onClick={() => setIsMobileMenuOpen(false)} style={{ fontSize: '1.5rem' }}>About</Link>
+            <Link href="/analytics" onClick={() => setIsMobileMenuOpen(false)} style={{ fontSize: '1.5rem' }}>Analytics</Link>
             <Link href="/dashboard" onClick={() => setIsMobileMenuOpen(false)} style={{ fontSize: '1.5rem' }}>Dashboard</Link>
             <div style={{ width: '50px', height: '1px', background: 'var(--glass-border)' }}></div>
             <Link href="/login" onClick={() => setIsMobileMenuOpen(false)} className="btn btn-secondary" style={{ width: '200px', textAlign: 'center' }}>Sign In</Link>
