@@ -22,7 +22,7 @@ export default async function AgentPage({ params }: PageProps) {
 
             <main className={styles.main}>
                 <div className="container" style={{ padding: '4rem 0' }}>
-                    <div style={{ display: 'grid', gridTemplateColumns: '1fr 350px', gap: '4rem' }}>
+                    <div className={styles.responsiveGrid}>
 
                         {/* Left Column: Details */}
                         <div>

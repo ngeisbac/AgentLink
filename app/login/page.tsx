@@ -11,14 +11,29 @@ export default function LoginPage() {
     const [password, setPassword] = useState("");
     const [isLoading, setIsLoading] = useState(false);
 
-    const handleLogin = (e: React.FormEvent) => {
+    const handleLogin = async (e: React.FormEvent) => {
         e.preventDefault();
         setIsLoading(true);
-        // Simulate login
-        setTimeout(() => {
+
+        try {
+            const res = await fetch('/api/auth/login', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({ email, password }),
+            });
+
+            if (res.ok) {
+                // Success
+                router.push('/dashboard');
+            } else {
+                const data = await res.json();
+                alert(data.error || 'Login failed');
+            }
+        } catch (err) {
+            alert('An unexpected error occurred');
+        } finally {
             setIsLoading(false);
-            router.push('/dashboard');
-        }, 1500);
+        }
     };
 
     return (

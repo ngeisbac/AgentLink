@@ -18,7 +18,7 @@ export default function Home() {
           </p>
           <div style={{ display: 'flex', gap: '1rem', justifyContent: 'center' }}>
             <Link href="/browse" className="btn btn-primary">Find an Agent</Link>
-            <Link href="/demo" className="btn btn-secondary">Watch Demo</Link>
+            <Link href="/about" className="btn btn-secondary">How it Works</Link>
           </div>
         </section>
 

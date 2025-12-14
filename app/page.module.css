@@ -18,10 +18,20 @@
 .main {
   flex: 1;
   padding-top: 80px;
-  /* Header height */
 }
 
-/* Responsive adjustments could go here */
+.responsiveGrid {
+  display: grid;
+  gap: 4rem;
+  grid-template-columns: 1fr 350px;
+}
+
+@media (max-width: 900px) {
+  .responsiveGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
 @media (max-width: 768px) {
   /* ... */
 }

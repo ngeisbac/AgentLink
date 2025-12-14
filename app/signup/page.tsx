@@ -9,16 +9,31 @@ export default function SignupPage() {
     const router = useRouter();
     const [email, setEmail] = useState("");
     const [password, setPassword] = useState("");
+    const [name, setName] = useState("");
     const [isLoading, setIsLoading] = useState(false);
 
-    const handleSignup = (e: React.FormEvent) => {
+    const handleSignup = async (e: React.FormEvent) => {
         e.preventDefault();
         setIsLoading(true);
-        // Simulate signup
-        setTimeout(() => {
+
+        try {
+            const res = await fetch('/api/auth/register', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({ email, password, name }),
+            });
+
+            if (res.ok) {
+                router.push('/login');
+            } else {
+                const data = await res.json();
+                alert(data.error || 'Signup failed');
+            }
+        } catch (err) {
+            alert('An unexpected error occurred');
+        } finally {
             setIsLoading(false);
-            router.push('/dashboard');
-        }, 1500);
+        }
     };
 
     return (
@@ -32,6 +47,8 @@ export default function SignupPage() {
                         <input
                             type="text"
                             required
+                            value={name}
+                            onChange={(e) => setName(e.target.value)}
                             style={{ width: '100%', padding: '0.75rem', borderRadius: '8px', border: '1px solid var(--glass-border)', background: 'var(--glass-bg)', color: 'white' }}
                             placeholder="John Doe"
                         />
